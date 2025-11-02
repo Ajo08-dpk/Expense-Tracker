@@ -1,0 +1,17 @@
+:root{
+  --orange: #FF8C00;
+  --ocean: #0066CC;
+}
+/* Pirate adventure background: placeholder SVG sea + ship */
+#parallax{background-image: url('pirate_sea.jpg'); background-size: cover; background-position: center; transform: translateZ(0); filter: saturate(1.05) brightness(0.95); opacity:0.9}
+
+/* Floating bounce */
+@keyframes bounce-small{0%{transform:translateY(0)}50%{transform:translateY(-12px)}100%{transform:translateY(0)}}
+.bounce{animation:bounce-small 0.6s ease-in-out}
+
+/* Toast */
+#toast .toast{background:#0f172a;color:white;padding:10px 14px;border-radius:8px;margin-top:8px;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+
+/* Table tweaks */
+#expense-table td, #expense-table th { text-align: left; padding: 10px; border-bottom: 1px solid rgba(0,0,0,0.04); }
+#expense-table thead th { font-weight: 700; }
